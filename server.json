@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/pep_parentescos-mcp",
+  "title": "PEP Estendida (Parentescos)",
+  "description": "Checks whether a person is Politically Exposed (PEP) or is related to a PEP, from the CPF. Platform-",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/pep_parentescos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_pep_parentescos"
+    }
+  ]
+}
